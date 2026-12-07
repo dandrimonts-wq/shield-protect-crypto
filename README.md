@@ -1,29 +1,28 @@
-# Shield Protect Crypto — bilingual website starter
+# PQR Radar — Tableau de bord — design reference
 
-A responsive French/English static landing page for the Shield Protect Crypto project.
+This is a design mockup created in a visual design tool, exported as a
+standalone page. Treat it as a REFERENCE MOCKUP, not production code:
+the markup and inline styles carry the design's precise values — colors,
+font sizes, spacing, radii, shadows, layout — which an implementation
+should replicate faithfully in its own components and styling system
+rather than copy wholesale.
 
-## Files
-- `index.html` — page structure and French default content
-- `styles.css` — responsive dark navy / blue visual design
-- `script.js` — language switcher and footer year
+## Contents
 
-## Preview locally
-Open `index.html` in a browser.
+- `Main.dc.html` — the artboard (a Design Component: an `<x-dc>`
+  template + a small logic class). The values to replicate live in its
+  inline `style="…"` attributes and the `<helmet><style>` block.
+- `support.js`, `vendor/` — what the page needs to run in a browser; not part
+  of the design.
 
-## Publish free with GitHub Pages
-1. Create a GitHub repository named `shield-protect-crypto`.
-2. Upload the three website files (`index.html`, `styles.css`, `script.js`) to the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Choose branch **main** and folder **/(root)**, then save.
-6. Wait for GitHub Pages to publish the site. The URL will be shown in Settings → Pages.
+## Viewing
 
-## Before public launch
-- Replace the placeholder contact email in `index.html`.
-- Add a real privacy policy and legal notice appropriate to the business and jurisdiction.
-- Verify company name, trademarks and domain availability.
-- Review all technical statements and add citations before publishing a live research dashboard.
-- The page is an informational prototype, not a security audit or certification.
+Extract the .zip, then double-click `Main.dc.html`. What it links on the web
+loads only while online. Files ending in .jsx need a compiler from the web, so
+parts of the page built from them work only while online.
 
-## Important
-The page uses Google Fonts from an external service. If unavailable, it falls back to system fonts. No customer data is collected by this prototype.
+Opened that way, the page shows the design as it was exported. If part of it
+stays blank, it may load module scripts, a script over 2 MB, or files of its
+own. To see those, or your own edits to these files, open it through a local
+web server: for example, run `python3 -I -m http.server --bind localhost` in
+this folder, open http://localhost:8000 and click `Main.dc.html`.
