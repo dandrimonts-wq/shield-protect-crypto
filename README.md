@@ -1,28 +1,35 @@
-# PQR Radar — Tableau de bord — design reference
+# Shield Protect Crypto
 
-This is a design mockup created in a visual design tool, exported as a
-standalone page. Treat it as a REFERENCE MOCKUP, not production code:
-the markup and inline styles carry the design's precise values — colors,
-font sizes, spacing, radii, shadows, layout — which an implementation
-should replicate faithfully in its own components and styling system
-rather than copy wholesale.
+Site vitrine bilingue français/anglais pour Shield Protect Crypto.
 
-## Contents
+## Contenu
 
-- `Main.dc.html` — the artboard (a Design Component: an `<x-dc>`
-  template + a small logic class). The values to replicate live in its
-  inline `style="…"` attributes and the `<helmet><style>` block.
-- `support.js`, `vendor/` — what the page needs to run in a browser; not part
-  of the design.
+- `index.html` — page principale responsive.
+- `styles.css` — charte graphique, mise en page responsive et navigation mobile.
+- `script.js` — changement de langue, persistance de la préférence et menu mobile.
+- `Article quantique.md` — article source sur les risques et enjeux quantiques.
+- `Main.dc.html` — maquette de référence du tableau de bord PQR.
+- `support.js`, `vendor/` — ressources de prévisualisation de la maquette Design Component.
 
-## Viewing
+## Modules de démonstration
 
-Extract the .zip, then double-click `Main.dc.html`. What it links on the web
-loads only while online. Files ending in .jsx need a compiler from the web, so
-parts of the page built from them work only while online.
+L'application regroupe un radar PQR, un estimateur d'échange et de staking, un
+tracker de portefeuille, des indicateurs de marché simulés, une checklist de
+préparation post-quantique et un carnet d'adresses multichaînes. Les préférences,
+le tracker et les adresses publiques sont conservés localement dans le navigateur.
 
-Opened that way, the page shows the design as it was exported. If part of it
-stays blank, it may load module scripts, a script over 2 MB, or files of its
-own. To see those, or your own edits to these files, open it through a local
-web server: for example, run `python3 -I -m http.server --bind localhost` in
-this folder, open http://localhost:8000 and click `Main.dc.html`.
+Les cours et rendements sont fictifs : aucune transaction, délégation de staking,
+analyse réseau ou opération cryptographique post-quantique n'est exécutée. Ne
+jamais saisir de clé privée ou de phrase de récupération. Toute connexion à des
+services réels nécessitera un backend sécurisé, des fournisseurs vérifiés et
+une revue de sécurité.
+
+## Aperçu local
+
+Depuis la racine du dépôt :
+
+```sh
+python3 -m http.server 4173
+```
+
+Puis ouvrir `http://localhost:4173/`.
